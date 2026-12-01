@@ -1,0 +1,30 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local settings
+.env
+.vscode/
+
+# Environment testing
+test_spark.ipynb
